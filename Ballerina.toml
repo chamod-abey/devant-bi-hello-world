@@ -1,0 +1,4 @@
+[package]
+org = "chamodorg"
+name = "devant_bi_hello_world"
+version = "1.0.0"
